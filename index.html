@@ -29,6 +29,8 @@
         h2 { margin: 0 0 12px; color: var(--muted); font-size: 11px; font-weight: 600; text-transform: uppercase; letter-spacing: .14em; text-align: center; }
         .social-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
         .social { display: flex; align-items: center; justify-content: center; min-height: 44px; border: 1px solid #334155; border-radius: 10px; font-size: 13px; transition: border-color .15s, background-color .15s; }
+        .projects { margin-bottom: 10px; }
+        .projects small { display: block; color: var(--muted); font-size: 13px; font-weight: 400; }
         .youtube { grid-column: 1 / -1; }
         footer { margin-top: 24px; text-align: center; font-size: 12px; color: var(--muted); }
         footer a { display: inline-flex; align-items: center; min-height: 44px; text-decoration: underline; text-underline-offset: 4px; }
@@ -56,6 +58,18 @@
         </nav>
         <section class="socials" aria-labelledby="social-heading">
             <h2 id="social-heading">More from Bear Media</h2>
+            <nav class="primary projects" aria-label="Bear Media projects">
+                <a class="card" href="https://scottishfootage.com/" target="_blank" rel="noopener noreferrer">
+                    <span class="icon" aria-hidden="true">🏔️</span>
+                    <span>Scottish Footage<small>License Scottish footage &amp; photos</small></span>
+                    <span class="arrow" aria-hidden="true">↗︎</span>
+                </a>
+                <a class="card" href="https://www.haggisandpixels.com/" target="_blank" rel="noopener noreferrer">
+                    <span class="icon" aria-hidden="true">🎨</span>
+                    <span>Haggis &amp; Pixels<small>Preview Scottish prints &amp; cards</small></span>
+                    <span class="arrow" aria-hidden="true">↗︎</span>
+                </a>
+            </nav>
             <nav class="social-grid" aria-label="Social links">
                 <a class="social youtube" href="https://www.youtube.com/@bearmedia70" target="_blank" rel="noopener noreferrer"><span aria-hidden="true">🎬&nbsp;</span> YouTube Portfolio</a>
                 <a class="social" href="https://www.instagram.com/bearmedia70/" target="_blank" rel="noopener noreferrer">Instagram</a>
